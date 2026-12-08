@@ -1,0 +1,113 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ภารกิจเสริม · นักสืบบทที่ 2 · IS2</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=Anuphan:wght@400;500;600;700&display=swap">
+<style>
+:root{--paper:#eef2f1;--sheet:#fff;--ink:#14313a;--mute:#5b7179;--line:#cfdcdc;--teal:#0f7c78;--tealsoft:#d6efec;--mark:#ffd84d;--marksoft:#fff3bf;--coral:#e2574c;--okc:#1d8a4e;--display:"Mitr",system-ui,sans-serif;--body:"Anuphan",Tahoma,system-ui,sans-serif;--r:14px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0e1c20;--sheet:#152a30;--ink:#e3eff0;--mute:#93aab0;--line:#2a454c;--teal:#4cc6be;--tealsoft:#173c3d;--mark:#f2c94c;--marksoft:#3b3418;--coral:#ff8a7e;--okc:#59d18e;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0e1c20;--sheet:#152a30;--ink:#e3eff0;--mute:#93aab0;--line:#2a454c;--teal:#4cc6be;--tealsoft:#173c3d;--mark:#f2c94c;--marksoft:#3b3418;--coral:#ff8a7e;--okc:#59d18e;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--body)}
+.w{max-width:980px;margin:0 auto;padding:18px 16px 60px}h1,h2,h3{font-family:var(--display);font-weight:500;margin:0 0 6px;line-height:1.3}
+h1{font-size:clamp(24px,4vw,34px)}h2{font-size:21px}.mut{color:var(--mute)}a{color:var(--teal)}
+.top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}.top a{font-family:var(--display);text-decoration:none}
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin:14px 0}
+.hero{background:linear-gradient(135deg,var(--tealsoft),var(--marksoft))}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.steps span{font-family:var(--display);font-size:14px;background:var(--sheet);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:10px 0}@media(max-width:700px){.flow{grid-template-columns:1fr 1fr}}
+.flow div{background:var(--tealsoft);border-radius:12px;padding:10px;font-size:14px}.flow b{display:block;font-family:var(--display);font-weight:500}
+.ex{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.ex button{all:unset;cursor:pointer;display:block;border:2px solid var(--line);border-radius:12px;padding:12px;background:var(--sheet)}
+.ex button.on{border-color:var(--teal);background:var(--tealsoft)}.ex button:focus-visible{outline:3px solid var(--mark)}
+.tag{display:inline-block;font-size:12px;font-family:var(--display);border-radius:999px;padding:1px 10px;background:var(--marksoft);margin-right:4px}
+.ex b{display:block;margin:4px 0 2px}.ex small{color:var(--mute);font-size:13px;display:block;line-height:1.45}
+label{display:block;font-weight:600;margin:12px 0 4px}textarea,input,select{width:100%;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+textarea{min-height:64px}.hint{font-weight:400;color:var(--mute);font-size:14px;display:block}
+.btn{font:inherit;font-family:var(--display);border:0;border-radius:10px;padding:8px 16px;background:var(--teal);color:#fff;cursor:pointer}.btn.alt{background:var(--sheet);color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.chips button{font:inherit;font-size:14px;border:1px solid var(--teal);color:var(--teal);background:transparent;border-radius:999px;padding:2px 12px;cursor:pointer}
+table{width:100%;border-collapse:collapse;margin-top:8px}th,td{border-bottom:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}th{font-family:var(--display);font-weight:500;font-size:14px;color:var(--mute)}
+td input,td select{padding:6px 8px}.del{background:none;border:0;color:var(--coral);font-size:20px;cursor:pointer}
+.chk label{font-weight:400;display:flex;gap:8px;margin:6px 0}.chk input{width:auto;margin-top:6px}
+.ok{color:var(--okc);font-weight:600}.warn{color:var(--coral)}
+#out{white-space:pre-wrap;font-size:14px}
+.tw{overflow-x:auto}
+footer{text-align:center;color:var(--mute);font-size:13px;margin-top:20px}
+@media print{.noprint,.top{display:none}body{background:#fff}.card{border:0;padding:0}}
+</style></head><body><div class="w">
+<div class="top noprint"><a href="index.html">← กลับเว็บ IS2</a><span class="mut">·</span><span class="mut">ภารกิจเสริม หน่วย 1</span></div>
+
+<div class="card hero"><span class="tag">ภารกิจเสริม</span><h1>🔎 นักสืบบทที่ 2: รุ่นพี่หาข้อมูลมาอย่างไร?</h1>
+<p style="margin:0">อ่านรายงาน IS จริงของรุ่นพี่ <b>เฉพาะบทที่ 2 และบรรณานุกรม</b> แล้วถอดวิธีออกมา จากนั้นใช้วิธีเดียวกันวางบทที่ 2 ของกลุ่มเรา</p>
+<div class="steps"><span>① เลือกเล่ม</span><span>② ถอดวิธี</span><span>③ เป็นกรรมการ</span><span>④ วางบทที่ 2 ของเรา</span><span>⑤ ส่งงาน</span></div></div>
+
+<div class="card"><h2>หลักคิด: บทที่ 2 มาจากไหน?</h2>
+<div class="flow"><div><b>1 ชื่อเรื่อง + วัตถุประสงค์</b>ของกลุ่มเรา</div><div><b>2 คำสำคัญ</b>แตกคำที่ต้องรู้จริง</div><div><b>3 หัวข้อย่อย</b>1 คำสำคัญ → 1 หัวข้อ</div><div><b>4 แหล่งน่าเชื่อถือ</b>หน่วยงานรัฐ งานวิจัย หนังสือ</div><div><b>5 เขียนด้วยคำตัวเอง</b>พร้อมอ้างอิงทุกครั้ง</div></div>
+<p class="mut" style="margin:0">ตัวอย่าง: "การใช้เวลาหน้าจอโทรศัพท์ของนักเรียน ม.2" → คำสำคัญ <i>เวลาหน้าจอ · ผลต่อสุขภาพ/การนอน · วัยรุ่น</i> → 3 หัวข้อในบทที่ 2</p></div>
+
+<div class="card"><h2>① เลือกเล่มที่กลุ่มได้รับ</h2><p class="mut" style="margin:0">ทุกเล่มเป็นรายงานที่มีอยู่จริงบนอินเทอร์เน็ต · กดชื่อเพื่อเลือก แล้วกด "เปิดอ่าน"</p>
+<div class="ex" id="ex"></div><div class="row" id="openRow" hidden><a class="btn" id="openA" target="_blank" rel="noopener" style="text-decoration:none">📖 เปิดอ่านเล่มนี้</a><span class="mut" id="openNote"></span></div></div>
+
+<div class="card" id="s2"><h2>② ถอดวิธีหาบทที่ 2</h2><p class="mut" style="margin:0" id="s2h">เลือกเล่มก่อน</p>
+<label>1) หัวข้อย่อยในบทที่ 2 มีอะไรบ้าง<span class="hint">เขียนเรียงเป็นข้อ เช่น 2.1 … 2.2 …</span></label><textarea data-k="q1"></textarea>
+<label>2) แต่ละหัวข้อโยงกับคำไหนในชื่อเรื่อง/วัตถุประสงค์<span class="hint">ถ้าหัวข้อไหนไม่โยงกับอะไรเลย ให้วงเล็บว่า (ไม่โยง)</span></label><textarea data-k="q2"></textarea>
+<label>3) ใช้แหล่งข้อมูลอะไรบ้าง<span class="hint">ดูจากการอ้างอิงในเนื้อหาและบรรณานุกรม</span></label><textarea data-k="q3"></textarea>
+<div class="chk" id="srcType"><span class="hint">ติ๊กประเภทแหล่งที่พบ:</span>
+<label><input type="checkbox" data-c="gov">หน่วยงานรัฐ/องค์กรที่เชื่อถือได้</label><label><input type="checkbox" data-c="res">งานวิจัย/บทความวิชาการ</label><label><input type="checkbox" data-c="book">หนังสือ/ตำรา/หนังสือเรียน</label><label><input type="checkbox" data-c="web">เว็บทั่วไป/บล็อก</label><label><input type="checkbox" data-c="none">ไม่พบการอ้างอิงเลย</label></div>
+<label>4) เขียนด้วยคำของตัวเอง หรือคัดลอกมาทั้งย่อหน้า? รู้ได้อย่างไร</label><textarea data-k="q4"></textarea>
+<label>5) ข้อมูลในบทที่ 2 ถูกเอาไปใช้ตรงไหนในบทที่ 3–4</label><textarea data-k="q5"></textarea></div>
+
+<div class="card"><h2>③ เป็นกรรมการ: ให้คะแนนบทที่ 2 เล่มนี้</h2>
+<div class="chk" id="rub"></div><p id="score" class="ok"></p>
+<label>สิ่งที่บทที่ 2 เล่มนี้ยังขาด / ถ้าเราแก้ จะแก้อะไร</label><textarea data-k="fix"></textarea></div>
+
+<div class="card"><h2>④ วางบทที่ 2 ของกลุ่มเรา</h2>
+<label>ชื่อเรื่องของกลุ่ม</label><input data-k="title" placeholder="เช่น การใช้เวลาหน้าจอโทรศัพท์ของนักเรียนชั้น ม.2">
+<label>วัตถุประสงค์<span class="hint">คัดลอกมาจากโครงร่าง (หน้า 1.4)</span></label><textarea data-k="obj"></textarea>
+<label>คำสำคัญที่ต้องรู้จริง<span class="hint">พิมพ์คั่นด้วยเครื่องหมายจุลภาค (,) แล้วกด "สร้างหัวข้อ"</span></label><input data-k="kw" placeholder="เวลาหน้าจอ, การนอนหลับ, วัยรุ่น">
+<div class="row"><button class="btn" id="mk">➕ สร้างหัวข้อจากคำสำคัญ</button><button class="btn alt" id="add">เพิ่มหัวข้อเอง</button></div>
+<div class="tw"><table><thead><tr><th style="width:8%">ข้อ</th><th>หัวข้อย่อยบทที่ 2</th><th style="width:22%">จะค้นจาก</th><th>แหล่ง/ลิงก์ที่เจอ</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
+<p class="mut" id="tw"></p></div>
+
+<div class="card"><h2>⑤ ส่งงาน</h2><p class="mut" style="margin:0">ข้อมูลบันทึกในเครื่องนี้อัตโนมัติ · กด "คัดลอกสรุป" แล้วไปวางใน Google Docs ส่งในไก่ทวง หรือกดพิมพ์</p>
+<label>สมาชิกกลุ่ม</label><input data-k="mem" placeholder="ชื่อ–เลขที่">
+<div class="row noprint"><button class="btn" id="cp">📋 คัดลอกสรุป</button><button class="btn alt" id="pr">🖨️ พิมพ์/บันทึก PDF</button><button class="btn alt" id="clr">ล้างคำตอบ</button><span id="msg" class="mut"></span></div>
+<textarea id="cpbox" hidden readonly style="min-height:160px;margin-top:8px"></textarea>
+<div id="out" hidden></div></div>
+
+<footer>ตัวอย่างรายงานเป็นของผู้เขียนและโรงเรียนต้นทาง ใช้เพื่อการศึกษาเท่านั้น · ห้ามคัดลอกเนื้อหา<br>© 2569 ครูคุ้ม อชิตพล บุณรัตน์ · โรงเรียนวังโพรงพิทยาคม</footer></div>
+<script>
+const EX=[
+{id:'suffi',t:'แอปพลิเคชัน "พอเพียงพอร์ท (Suffi-Port)"',sch:'วังโพรงพิทยาคม (รุ่นพี่เรา)',k:'🛠️ สร้างชิ้นงาน',u:'examples/suffi-port-2569.pdf',n:'เล่มหลัก · โครงงานคณิตศาสตร์ ม.ต้น 2569'},
+{id:'shoe',t:'รองเท้ากันน้ำ',sch:'โรงเรียนสุราษฎร์ธานี ๒ · IS ม.2',k:'🧪 ทดลอง',u:'https://anyflip.com/yyoeh/zmha/basic',n:'สังเกต: แตกหัวข้อบทที่ 2 ตามวัสดุที่ทดลอง'},
+{id:'money',t:'สำรวจพฤติกรรมการใช้จ่ายของนักเรียน ม.2',sch:'โรงเรียนบุ่งคล้านคร · IS2',k:'📋 สำรวจ',u:'http://www.thaischool.in.th/_files_school/43100892/workstudent/43100892_1_20211203-090924.pdf',n:'เทียบกับ Suffi-Port เรื่องเงินเหมือนกัน'},
+{id:'lib',t:'ความพึงพอใจในการใช้ห้องสมุดของนักเรียน ม.2',sch:'โรงเรียนบุ่งคล้านคร · IS2',k:'📋 สำรวจ',u:'https://filesthaischool0.com/files/uppic/43100892/document/43100892_0_20211119-092501.pdf',n:'สังเกต: มีความรู้เรื่องแบบสอบถามรองรับไหม'},
+{id:'phone',t:'การใช้โทรศัพท์มือถือของนักเรียน',sch:'โรงเรียนบุ่งคล้านคร',k:'📋 สำรวจ',u:'https://www.bnkschool.ac.th/_files_school/43100892/workstudent/43100892_1_20211203-091729.pdf',n:'ใช้ชื่อบทว่า "เอกสารและงานวิจัยที่เกี่ยวข้อง"'},
+{id:'sat',t:'ดาวเทียม',sch:'รายงานการศึกษาค้นคว้า (SlideShare)',k:'📚 ค้นเอกสาร',u:'https://www.slideshare.net/slideshow/ss-45521452/45521452',n:'งานค้นเอกสารล้วน ไม่เก็บข้อมูลเอง'}];
+const RUB=['หัวข้อย่อยทุกข้อโยงกับชื่อเรื่อง/วัตถุประสงค์','ใช้แหล่งที่น่าเชื่อถืออย่างน้อย 3 แหล่ง','มีการอ้างอิงในเนื้อหา (บอกว่าเอามาจากไหน)','เขียนด้วยคำของตัวเอง ไม่คัดลอกทั้งย่อหน้า','บรรณานุกรมครบตามที่อ้างในเนื้อหา'];
+const KEY='is2-ch2-v1';let S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+S.rows=S.rows||[];S.c=S.c||{};S.r=S.r||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function exs(){$('ex').innerHTML=EX.map(e=>`<button type="button" data-id="${e.id}" class="${S.pick===e.id?'on':''}"><span class="tag">${e.k}</span><b>${esc(e.t)}</b><small>${esc(e.sch)}</small><small>${esc(e.n)}</small></button>`).join('');
+ const e=EX.find(x=>x.id===S.pick);$('openRow').hidden=!e;if(e){$('openA').href=e.u;$('openNote').textContent='อ่านเฉพาะบทที่ 2 และบรรณานุกรม';$('s2h').textContent='เล่มที่กำลังถอด: '+e.t}}
+$('ex').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;S.pick=b.dataset.id;save();exs()};
+document.querySelectorAll('[data-k]').forEach(el=>{el.value=S[el.dataset.k]||'';el.addEventListener('input',()=>{S[el.dataset.k]=el.value;save()})});
+document.querySelectorAll('#srcType [data-c]').forEach(el=>{el.checked=!!S.c[el.dataset.c];el.onchange=()=>{S.c[el.dataset.c]=el.checked;save()}});
+$('rub').innerHTML=RUB.map((r,i)=>`<label><input type="checkbox" data-r="${i}" ${S.r[i]?'checked':''}>${r}</label>`).join('');
+const sc=()=>{const n=RUB.filter((_,i)=>S.r[i]).length;$('score').textContent=`ผ่าน ${n}/${RUB.length} ข้อ`+(n>=4?' · บทที่ 2 ดีมาก':n>=2?' · พอใช้ ยังปรับได้':' · ต้องปรับเยอะ')};
+$('rub').onchange=e=>{S.r[e.target.dataset.r]=e.target.checked;save();sc()};sc();
+const SRC=['หน่วยงานรัฐ','งานวิจัย/ThaiJO','หนังสือ/หนังสือเรียน','สัมภาษณ์ผู้รู้','เว็บอื่น ๆ'];
+function rows(){$('tb').innerHTML=S.rows.map((r,i)=>`<tr><td>2.${i+1}</td><td><input data-i="${i}" data-f="t" value="${esc(r.t)}"></td><td><select data-i="${i}" data-f="s">${SRC.map(s=>`<option ${r.s===s?'selected':''}>${s}</option>`).join('')}</select></td><td><input data-i="${i}" data-f="l" value="${esc(r.l)}" placeholder="ชื่อแหล่ง หรือ ลิงก์"></td><td><button class="del" data-x="${i}" aria-label="ลบหัวข้อ">×</button></td></tr>`).join('');
+ const n=S.rows.length,f=S.rows.filter(r=>(r.l||'').trim()).length,w=S.rows.filter(r=>r.s==='เว็บอื่น ๆ').length;
+ $('tw').innerHTML=n?`มี ${n} หัวข้อ · หาแหล่งแล้ว ${f}/${n}`+(n<3?' · <span class="warn">ควรมีอย่างน้อย 3 หัวข้อ</span>':'')+(w>n/2?' · <span class="warn">ใช้เว็บทั่วไปเยอะไป ลองหาแหล่งที่น่าเชื่อถือกว่านี้</span>':''):'ยังไม่มีหัวข้อ'}
+$('tb').oninput=e=>{const i=e.target.dataset.i;if(i==null)return;S.rows[i][e.target.dataset.f]=e.target.value;save();if(e.target.tagName==='SELECT')rows()};
+$('tb').onchange=$('tb').oninput;
+$('tb').onclick=e=>{const x=e.target.dataset.x;if(x==null)return;S.rows.splice(+x,1);save();rows()};
+$('mk').onclick=()=>{const k=(S.kw||'').split(/[,，、]/).map(s=>s.trim()).filter(Boolean);const have=S.rows.map(r=>r.t);k.forEach(w=>{if(!have.includes(w))S.rows.push({t:w,s:SRC[0],l:''})});save();rows()};
+$('add').onclick=()=>{S.rows.push({t:'',s:SRC[0],l:''});save();rows()};
+function summary(){const e=EX.find(x=>x.id===S.pick);const cs={gov:'หน่วยงานรัฐ',res:'งานวิจัย',book:'หนังสือ',web:'เว็บทั่วไป',none:'ไม่พบการอ้างอิง'};
+ return `ภารกิจเสริม: นักสืบบทที่ 2 (IS2)\nสมาชิก: ${S.mem||'-'}\n\n[ถอดวิธี] เล่ม: ${e?e.t+' ('+e.sch+')':'-'}\n1) หัวข้อย่อย: ${S.q1||'-'}\n2) โยงกับ: ${S.q2||'-'}\n3) แหล่งข้อมูล: ${S.q3||'-'}\n   ประเภทที่พบ: ${Object.keys(S.c).filter(k=>S.c[k]).map(k=>cs[k]).join(', ')||'-'}\n4) คำของตัวเอง?: ${S.q4||'-'}\n5) ใช้ต่อในบท 3–4: ${S.q5||'-'}\n\n[กรรมการ] ผ่าน ${RUB.filter((_,i)=>S.r[i]).length}/${RUB.length} ข้อ\nสิ่งที่ยังขาด: ${S.fix||'-'}\n\n[บทที่ 2 ของกลุ่มเรา]\nชื่อเรื่อง: ${S.title||'-'}\nวัตถุประสงค์: ${S.obj||'-'}\n`+(S.rows.length?S.rows.map((r,i)=>`2.${i+1} ${r.t||'-'} — ค้นจาก ${r.s} — ${r.l||'(ยังไม่ได้หา)'}`).join('\n'):'(ยังไม่มีหัวข้อ)')}
+$('cp').onclick=async()=>{const t=summary();const b=$('cpbox');b.value=t;b.hidden=false;b.select();try{await navigator.clipboard.writeText(t);$('msg').textContent='คัดลอกแล้ว ✓'}catch(e){$('msg').textContent='คัดลอกจากกล่องข้างล่างแทน (Ctrl+C)'}};
+$('pr').onclick=()=>{$('out').textContent=summary();$('out').hidden=false;print();setTimeout(()=>$('out').hidden=true,500)};
+$('clr').onclick=()=>{if(!confirm('ล้างคำตอบทั้งหมดในเครื่องนี้?'))return;S={rows:[],c:{},r:{}};save();location.reload()};
+exs();rows();
+</script></body></html>
